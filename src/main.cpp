@@ -1,4 +1,4 @@
-constexpr auto version = "1.11 (08/Dic/2026)";
+constexpr auto version = "1.12 (08/Dic/2026)";
 
 #include <Arduino.h>
 #include <EEPROM.h>
@@ -46,7 +46,7 @@ constexpr int PIN_DIRECCION_RS485_2 = 24;
 constexpr auto TIEMPO_MODO_INICIO_CICLO = 60000ul;
 constexpr auto TIEMPO_BOMBA_INICIO = 5000ul;
 constexpr auto TIEMPO_FINAL_DE_CICLO = 5ul * 60ul * 1000ul;
-constexpr auto TIEMPO_DEFROST = 6ul * 60ul * 1000ul;
+constexpr auto TIEMPO_DEFROST = 7ul * 60ul * 1000ul + 30ul * 1000ul;
 constexpr auto TIEMPO_ARRANQUE_CONTACTOR = 10000ul;
 constexpr auto TIEMPO_MODO_CRUZERO = 27_min;
 constexpr auto TIEMPO_DELAY_CRUZERO_PAUSA_BOMBA = 15_min;
